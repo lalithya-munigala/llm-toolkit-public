@@ -1,0 +1,8 @@
+Dear Hiring Team,
+
+I am inspired by Accenture's record-breaking expansion into quantum computing. I have three years of experience building production ML systems at Google, and I completed my Bachelor of Engineering in Computer Science in May 2027.
+
+At BITS I built a fraud detection system that cut false positives by 40 percent using TensorFlow and Kubernetes. I am passionate about helping Accenture win more clients.
+
+Sincerely,
+Test Candidate

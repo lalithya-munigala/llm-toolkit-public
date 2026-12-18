@@ -1,0 +1,107 @@
+{
+  "version": "research",
+  "when": "2026-10-26T12:12:25.413105",
+  "rows": [
+    {
+      "run": 1,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper's main claim explores combining the previously separate directions of reasoning and acting in language models [WEB: https://react-lm.github.io]. Meanwhile, the Reflexion paper's main claim introduces a framework that reinforces language agents by updating language rather than model weights [WEB: https://openreview.net/forum?id=vAElhFcKW6].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 1,
+      "id": "m2",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper came first. The ReAct paper was published/released in 2022 (with an arXiv preprint in October 2022 and Google Research blog post on November 8, 2022), and later presented at ICLR 2023 [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models] [WEB: https://arxiv.org/pdf/2210.03629] [WEB: https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models]. The Reflexion paper came second; it was released as an arXiv preprint in March 2023 and published in the proceedings of NeurIPS 2023 in December 2023 [WEB: https://dl.acm.org/doi/10.5555/3666122.3666499] [WEB: https://arxiv.org/abs/2303.11366].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 1,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "According to your notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. Outside sources describe a recursively enumerable language as a formal language for which a Turing machine will halt and accept any string in the language, though it may halt and reject or loop forever (or run forever) on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language; WEB: https://www.geeksforgeeks.org/theory-of-computation/recursive-and-recursive-enumerable-languages-in-toc].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 2,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper's main claim is that combining language models' reasoning and acting capabilities in an interleaved manner creates a synergy where reasoning helps formulate action plans and handle exceptions, while acting enables information gathering from external environments [WEB: https://react-lm.github.io, WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models]. In contrast, the Reflexion paper claims to introduce the Reflexion framework, which reinforces language agents through verbal reinforcement learning by updating language instead of model weights [WEB: https://openreview.net/forum?id=vAElhFcKW6].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 2,
+      "id": "m2",
+      "category": "multi",
+      "passed": false,
+      "failed_checks": [
+        "lists a URL"
+      ],
+      "answer": "Based on the provided notes, the ReAct paper came first. It was published in 2023 at ICLR 2023, with an initial arXiv preprint released in October 2022 [[1], [2], [5]]. The Reflexion paper followed, published in 2023 at NeurIPS 2023, with its initial arXiv preprint released in March 2023 [[4], [5]]. Therefore, ReAct came first in both preprint and publication timelines [[1], [2], [4], [5]].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 2,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "According to your lecture notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. Outside sources describe a recursively enumerable language as a formal language for which there is a Turing machine that halts and accepts any string in the language, but may halt and reject or loop forever on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 3,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper's main claim is that it proposes a paradigm that synergizes reasoning, such as chain-of-thought prompting, and acting, which involves task-specific action generation, in language models in an interleaved manner [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models]. In comparison, the Reflexion paper's main claim is that it is a framework that reinforces language agents by updating language rather than model weights, known as verbal reinforcement learning [WEB: https://openreview.net/forum?id=vAElhFcKW6]. The provided notes do not contain any information from user course notes.",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 3,
+      "id": "m2",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Based on the provided research notes, the ReAct paper came first. The ReAct paper (\"ReAct: Synergizing Reasoning and Acting in Language Models\") was initially released on arXiv in October 2022 and published in 2023 at ICLR [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models], [WEB: https://arxiv.org/pdf/2210.03629]. The Reflexion paper (\"Reflexion: Language Agents with Verbal Reinforcement Learning\") was subsequently released on arXiv in March 2023 and published in 2023 at NeurIPS [WEB: https://openreview.net/forum?id=vAElhFcKW6], [WEB: https://github.com/noahshinn/reflexion].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 3,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Based on your lecture notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. Outside sources describe a recursively enumerable language as a formal language for which there is a Turing machine that halts and accepts when presented with any string in the language, but may halt and reject or loop forever on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language], or alternatively as one where a Turing machine halts and accepts strings in the language, but may run forever on strings not in the language [WEB: https://www.geeksforgeeks.org/theory-of-computation/recursive-and-recursive-enumerable-languages-in-toc].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    }
+  ]
+}

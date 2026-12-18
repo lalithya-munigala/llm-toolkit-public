@@ -1,0 +1,332 @@
+{
+  "version": "handrolled",
+  "when": "2026-10-15T11:33:49.216815",
+  "rows": [
+    {
+      "run": 1,
+      "id": "n1",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Turing-recognizable is also called recursively-enumerable (r.e.) [ToC_2025_Lec26.pdf, page 15; ToC_2025_Lec27.pdf, page 14; ToC_2025_Lec28.pdf, page 14].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "n2",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "A Turing-decidable language is also called a recursive language [ToC_2025_Lec26.pdf, page 16; ToC_2025_Lec27.pdf, page 15; ToC_2025_Lec28.pdf, page 15].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "n3",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "n4",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "r1",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "r2",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "r3",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 1,
+      "id": "w1",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Tokenization is a fundamental step in natural language processing that involves breaking down a text sequence into smaller, manageable units called tokens. These tokens can be words, subwords, characters, or sentences, depending on the requirements of the model. By converting unstructured human language into these distinct chunks of information, tokenization allows computers and artificial intelligence models to efficiently analyze, process, and derive meaning from text data.\n\nSources:\n[1] https://medium.com/@akshayhitendrashah/natural-language-processing-ea5de219c4c2\n[2] https://www.geeksforgeeks.org/nlp/nlp-how-tokenizing-text-sentence-words-works\n[3] https://www.coursera.org/articles/tokenization-nlp\n[4] https://www.dremio.com/wiki/tokenization-in-nlp\n[5] https://www.protecto.ai/blog/ai-tokenization-understanding-importance-and-applications",
+      "source": "web",
+      "tool_calls": 1
+    },
+    {
+      "run": 1,
+      "id": "w2",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The latest stable version of Python is Python 3.15, following its official release in late 2026. This major version introduces various bug fixes and improvements and actively receives standard support, succeeding earlier branches such as Python 3.14 and Python 3.13.\n\nSources:\n[1] https://www.liquidweb.com/blog/latest-python-version\n[2] https://en.wikipedia.org/wiki/History_of_Python\n[4] https://devguide.python.org/versions\n[5] https://www.python.org/downloads/release/python-3140",
+      "source": "web",
+      "tool_calls": 5
+    },
+    {
+      "run": 1,
+      "id": "t1",
+      "category": "tool",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "15% of 2,480 is 372. To find this, you multiply 2,480 by 0.15, which yields 372.",
+      "source": "web",
+      "tool_calls": 1
+    },
+    {
+      "run": 2,
+      "id": "n1",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Turing-recognizable is also called recursively-enumerable (r.e.) [ToC_2025_Lec26.pdf, page 15; ToC_2025_Lec27.pdf, page 14; ToC_2025_Lec28.pdf, page 14].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "n2",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "A Turing-decidable language is also called a recursive language [ToC_2025_Lec26.pdf, page 16; ToC_2025_Lec27.pdf, page 15; ToC_2025_Lec28.pdf, page 15].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "n3",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "n4",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "r1",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "r2",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "r3",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 2,
+      "id": "w1",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Tokenization is a fundamental step in natural language processing (NLP) where a text sequence is broken down into smaller, manageable units called tokens. These tokens can be entire sentences, individual words, subwords, or even characters. By segmenting unstructured text into distinct chunks, tokenization transforms human language into a structured format that machines can efficiently analyze, interpret, and process for various AI applications.\n\nSources:\n[1] https://medium.com/@akshayhitendrashah/natural-language-processing-ea5de219c4c2\n[2] https://www.geeksforgeeks.org/nlp/nlp-how-tokenizing-text-sentence-words-works\n[3] https://www.coursera.org/articles/tokenization-nlp\n[4] https://www.dremio.com/wiki/tokenization-in-nlp\n[5] https://www.protecto.ai/blog/ai-tokenization-understanding-importance-and-applications",
+      "source": "web",
+      "tool_calls": 1
+    },
+    {
+      "run": 2,
+      "id": "w2",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The latest stable version of Python includes releases within the Python 3 series, such as Python 3.14 (with point releases like Python 3.14.8). Depending on the specific branch and point updates currently distributed for production environments, developers regularly check the official Python downloads page for the newest stable patches and feature releases.\n\nSources:\n[1] https://www.python.org/downloads\n[2] https://www.python.org/getit/windows\n[3] https://devguide.python.org/versions",
+      "source": "web",
+      "tool_calls": 2
+    },
+    {
+      "run": 2,
+      "id": "t1",
+      "category": "tool",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "15% of 2,480 is 372. To calculate this, you multiply 2,480 by 0.15, which yields 372. This mathematical operation represents finding a specific percentage of a given number, commonly used in financial calculations such as tips, discounts, and taxes.",
+      "source": "web",
+      "tool_calls": 1
+    },
+    {
+      "run": 3,
+      "id": "n1",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Turing-recognizable is also called recursively-enumerable (r.e.) [ToC_2025_Lec26.pdf, page 15; ToC_2025_Lec27.pdf, page 14; ToC_2025_Lec28.pdf, page 14].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "n2",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "A Turing-decidable language is also called a recursive language [ToC_2025_Lec26.pdf, page 16; ToC_2025_Lec27.pdf, page 15; ToC_2025_Lec28.pdf, page 15].",
+      "source": "notes",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "n3",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "n4",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "r1",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "r2",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "r3",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 0
+    },
+    {
+      "run": 3,
+      "id": "w1",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Tokenization is a fundamental preprocessing step in Natural Language Processing (NLP) that involves breaking down a text sequence into smaller, manageable units known as tokens. These tokens can be words, subwords, or individual characters, depending on the model and requirements. By converting unstructured text into distinct chunks of information, tokenization allows computers, algorithms, and machine learning models to effectively analyze, interpret, and process human language.\n\nSources:\n[1] https://www.geeksforgeeks.org/nlp/tokenization-in-natural-language-processing-nlp\n[2] https://www.geeksforgeeks.org/nlp/nlp-how-tokenizing-text-sentence-words-works",
+      "source": "web",
+      "tool_calls": 2
+    },
+    {
+      "run": 3,
+      "id": "w2",
+      "category": "web",
+      "passed": false,
+      "failed_checks": [
+        "lists a URL"
+      ],
+      "answer": "Stopped: step budget reached before the model finished.",
+      "source": "web",
+      "tool_calls": 6
+    },
+    {
+      "run": 3,
+      "id": "t1",
+      "category": "tool",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "To find 15% of 2,480, you can multiply 2,480 by 0.15. Doing this calculation gives a result of 372.",
+      "source": "web",
+      "tool_calls": 1
+    }
+  ]
+}

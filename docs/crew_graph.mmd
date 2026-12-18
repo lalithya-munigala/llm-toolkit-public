@@ -1,0 +1,23 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	supervisor(supervisor)
+	researcher_node(researcher_node)
+	writer_node(writer_node)
+	editor_node(editor_node)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> supervisor;
+	editor_node --> supervisor;
+	researcher_node --> supervisor;
+	supervisor -. &nbsp;done&nbsp; .-> __end__;
+	supervisor -. &nbsp;editor&nbsp; .-> editor_node;
+	supervisor -. &nbsp;researcher&nbsp; .-> researcher_node;
+	supervisor -. &nbsp;writer&nbsp; .-> writer_node;
+	writer_node --> supervisor;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

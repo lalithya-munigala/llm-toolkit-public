@@ -1,0 +1,105 @@
+{
+  "version": "research-noreflect",
+  "when": "2026-10-26T12:17:38.276506",
+  "rows": [
+    {
+      "run": 1,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper proposes that large language models can synergize reasoning and acting by generating interleaved reasoning traces and task-specific actions to create a closed-loop decision-making system [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models, WEB: https://app.readytensor.ai/publications/reproduction-of-iclr-2023-paper-react-synergizing-reasoning-and-acting-in-language-models-2Y9YiDFOcQz3]. This integration improves task accuracy, interpretability, and trustworthiness [WEB: https://paperswithcode.com/paper/react-synergizing-reasoning-and-acting-in]. In contrast, the Reflexion paper proposes a framework to reinforce language agents through linguistic feedback rather than weight updates, allowing them to learn from trial-and-error without fine-tuning [WEB: https://openreview.net/forum?id=vAElhFcKW6]. Reflexion agents use verbal reflection on task feedback stored in an episodic memory buffer to improve decision-making in later trials [WEB: https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 1,
+      "id": "m2",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper came first, published in 2023 with an initial arXiv preprint and blog post in late 2022 [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models] [WEB: https://arxiv.org/abs/2210.03629] [WEB: https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models]. The Reflexion paper followed in 2023, featuring an initial arXiv preprint in March 2023 [WEB: https://dl.acm.org/doi/10.5555/3666122.3666499] [WEB: https://arxiv.org/abs/2303.11366].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 1,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "In your lecture notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. Outside sources describe a recursively enumerable language as a formal language for which there is a Turing machine that halts and accepts strings in the language, but may halt and reject or loop forever on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 2,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper claims that combining reasoning and acting in an interleaved manner synergistically allows language models to solve language reasoning and decision-making tasks better than studying them separately [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models, WEB: https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models], systematically outperforming reasoning-only or acting-only paradigms [WEB: https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models]. In contrast, the Reflexion paper claims that reinforcing language agents through linguistic feedback and reflection (verbal reinforcement learning) without adjusting model weights\u2014specifically by having agents reflect on task feedback and storing this text in an episodic memory buffer\u2014induces better decision-making in subsequent trials and leads to substantial improvements over baseline agents [WEB: https://dl.acm.org/doi/10.5555/3666122.3666499, WEB: https://openreview.net/forum?id=vAElhFcKW6, WEB: https://www.youtube.com/watch?v=LxBDh5YouGc].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 2,
+      "id": "m2",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper came first. It was published in October 2022 on arXiv and presented at ICLR 2023 [WEB: https://arxiv.org/abs/2210.03629]. The Reflexion paper followed in 2023, published on arXiv and presented at NeurIPS 2023 [WEB: https://arxiv.org/abs/2303.11366].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 2,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "According to the lecture notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. An outside source describes a recursively enumerable language as a formal language for which a Turing machine will halt and accept any string in the language, while it may halt and reject or loop forever on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 3,
+      "id": "m1",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper's main claim is that large language models can generate reasoning traces and task-specific actions in an interleaved manner to create a synergy that solves various language reasoning and decision-making tasks, systematically outperforming reasoning-only and acting-only paradigms [WEB: https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models, WEB: https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models]. In contrast, the Reflexion paper claims to introduce a novel framework that reinforces language agents through linguistic feedback and trial-and-error learning without requiring expensive model fine-tuning or weight updates [WEB: https://collaborate.princeton.edu/en/publications/reflexion-language-agents-with-verbal-reinforcement-learning-2]. Reflexion enhances these agents by having them reflect on task feedback and store this reflective text in an episodic memory buffer for better decision-making in subsequent trials [WEB: https://www.youtube.com/watch?v=LxBDh5YouGc]. No claims from user course notes were provided.",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    },
+    {
+      "run": 3,
+      "id": "m2",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "The ReAct paper came first, having been introduced as an arXiv preprint in October 2022 and published at ICLR in 2023 [WEB: https://arxiv.org/abs/2210.03629]. The Reflexion paper was published later in 2023 [WEB: https://openreview.net/forum?id=vAElhFcKW6].",
+      "source": "web",
+      "tool_calls": 3,
+      "iterations": 4
+    },
+    {
+      "run": 3,
+      "id": "m3",
+      "category": "multi",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "According to your lecture notes, Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14]. An outside source describes a recursively enumerable language as a formal language for which a Turing machine will halt and accept any string in the language, but may halt and reject or loop forever on strings not in the language [WEB: https://en.wikipedia.org/wiki/Recursively_enumerable_language].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 3
+    }
+  ]
+}

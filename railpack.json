@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "deploy": {
+    "startCommand": "sh -c \"python -c 'from hermes.setup_data import ensure_database; ensure_database()' && python -m uvicorn hermes.main:app --host 0.0.0.0 --port ${PORT:-8000}\""
+  }
+}

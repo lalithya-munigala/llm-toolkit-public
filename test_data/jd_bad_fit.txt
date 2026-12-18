@@ -1,0 +1,22 @@
+Senior DevOps Engineer
+
+We need a Senior DevOps Engineer to manage our cloud infrastructure and CI/CD pipelines.
+
+Responsibilities:
+- Design and maintain Kubernetes clusters across multiple cloud providers
+- Build and manage CI/CD pipelines using Jenkins and Terraform
+- Automate infrastructure using Ansible
+- Manage AWS and Azure cloud environments
+
+Required Skills:
+- Kubernetes
+- Terraform
+- Jenkins
+- Ansible
+- AWS
+- Azure
+- 5+ years of DevOps experience
+
+Preferred:
+- Golang scripting experience
+- Site Reliability Engineering background

@@ -1,0 +1,20 @@
+Machine Learning Research Intern
+
+We are looking for a Machine Learning Research Intern to support our team in building and fine-tuning large language models.
+
+Responsibilities:
+- Implement and evaluate parameter-efficient fine-tuning techniques (LoRA, PEFT)
+- Build ML pipelines using PyTorch and Hugging Face Transformers
+- Work with Python for data processing and experimentation
+- Use Git/GitHub for version control and collaboration
+
+Required Skills:
+- Python
+- PyTorch
+- Hugging Face Transformers
+- LoRA or PEFT experience
+- Git
+
+Preferred:
+- Experience with Streamlit or similar prototyping tools
+- Familiarity with deep learning concepts

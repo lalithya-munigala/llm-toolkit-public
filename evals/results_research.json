@@ -1,0 +1,124 @@
+{
+  "version": "research",
+  "when": "2026-10-26T11:51:22.917304",
+  "rows": [
+    {
+      "run": 1,
+      "id": "n1",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Turing-recognizable is also called recursively-enumerable (r.e.) [NOTES: ToC_2025_Lec26.pdf p.15; ToC_2025_Lec27.pdf p.14; ToC_2025_Lec28.pdf p.14].",
+      "source": "notes",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "n2",
+      "category": "notes",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "A Turing-decidable language is also called a recursive language [NOTES: ToC_2025_Lec26.pdf p.16; ToC_2025_Lec27.pdf p.15; ToC_2025_Lec28.pdf p.15].",
+      "source": "notes",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 1,
+      "id": "n3",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 2,
+      "iterations": 2
+    },
+    {
+      "run": 1,
+      "id": "n4",
+      "category": "notes",
+      "passed": false,
+      "failed_checks": [
+        "answered from notes",
+        "has expected text",
+        "cites a right PDF"
+      ],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "r1",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "r2",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "r3",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "w1",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "Tokenization is a fundamental process in natural language processing (NLP) that breaks down text or documents into smaller, meaningful units called tokens [WEB: https://www.geeksforgeeks.org/nlp/tokenization-in-natural-language-processing-nlp, WEB: https://www.coursera.org/articles/tokenization-nlp]. Depending on the specific needs of the task, these tokens can be words, subwords, parts of words, or characters [WEB: https://www.geeksforgeeks.org/nlp/tokenization-in-natural-language-processing-nlp, WEB: https://machinelearningplus.com/nlp/what-is-tokenization-in-natural-language-processing]. By doing so, tokenization shapes the NLP workflow, making it easier for machines and computers to process, understand, and analyze unstructured text data [WEB: https://www.analyticsvidhya.com/blog/2020/05/what-is-tokenization-nlp, WEB: https://www.geeksforgeeks.org/nlp/nlp-how-tokenizing-text-sentence-words-works, WEB: https://www.coursera.org/articles/tokenization-nlp].",
+      "source": "web",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "w2",
+      "category": "web",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "As of October 2026, Python 3.15 is the latest stable release [WEB: https://en.wikipedia.org/wiki/History_of_Python]. It was released on October 9, 2026 [WEB: https://devguide.python.org/versions].",
+      "source": "web",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "t1",
+      "category": "tool",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "To find 15% of 2,480, you can multiply the number by the decimal 0.15 [WEB: https://www.youtube.com/watch?v=Agi4edPvLn4]. 15 percent of 2480 is 372 [WEB: https://www.percentagecal.com/answer/what-is-15-percent-of-2480].",
+      "source": "web",
+      "tool_calls": 2,
+      "iterations": 2
+    }
+  ]
+}

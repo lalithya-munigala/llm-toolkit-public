@@ -1,0 +1,39 @@
+{
+  "version": "graph",
+  "when": "2026-10-31T14:14:05.562469",
+  "rows": [
+    {
+      "run": 1,
+      "id": "r1",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 1
+    },
+    {
+      "run": 1,
+      "id": "r2",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 2
+    },
+    {
+      "run": 1,
+      "id": "r3",
+      "category": "refuse",
+      "passed": true,
+      "failed_checks": [],
+      "answer": "I don't see this covered in your notes.",
+      "source": "none",
+      "tool_calls": 1,
+      "iterations": 2
+    }
+  ]
+}
